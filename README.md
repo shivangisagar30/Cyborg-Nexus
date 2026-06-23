@@ -1,8 +1,6 @@
 # Cyborg Nexus
 
-A futuristic cyborg-themed landing page developed for the Techfest IIT Bombay 2026 Campus Ambassador Web Development Task. It uses a neon cyber style, a simple structure, and a responsive layout so it stays beginner-friendly.
-
-Updated GitHub Pages deployment
+A futuristic cyborg-themed landing page developed for the Techfest IIT Bombay 2026 Campus Ambassador Web Development Task. It uses a neon cyber style, a simple structure, and a responsive layout so it stays beginner-friendly
 
 ## Features
 
@@ -19,7 +17,7 @@ Updated GitHub Pages deployment
 
 ## Live Demo
 
-[View the live demo]
+https://shivangisagar30.github.io/Cyborg-Nexus/
 
 ## Video Demonstration
 
