@@ -2,6 +2,8 @@
 
 A futuristic cyborg-themed landing page developed for the Techfest IIT Bombay 2026 Campus Ambassador Web Development Task. It uses a neon cyber style, a simple structure, and a responsive layout so it stays beginner-friendly.
 
+Updated GitHub Pages deployment
+
 ## Features
 
 - Responsive Design
