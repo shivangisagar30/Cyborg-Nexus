@@ -33,7 +33,7 @@ Desktop View
 Mobile View
 
 - Homepage
-Footer Section
+- Footer Section
   
 ## Author
 
