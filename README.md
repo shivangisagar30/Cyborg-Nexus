@@ -21,7 +21,7 @@ https://shivangisagar30.github.io/Cyborg-Nexus/
 
 ## Video Demonstration
 
-[Watch the demo video]
+https://drive.google.com/file/d/1itX3Nym7P4CigmLR1Tobq1qgiCn5Afe_/view?usp=drive_link
 
 ## Images
 
